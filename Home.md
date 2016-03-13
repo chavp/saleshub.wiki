@@ -1,1 +1,1 @@
-* Begin[https://github.com/chavp/saleshub/wiki/Begin]
+* Begin https://github.com/chavp/saleshub/wiki/Begin
