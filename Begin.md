@@ -1,4 +1,5 @@
 Tools for SourceControl
+- install git https://git-scm.com/downloads
 - install tortoisegit https://tortoisegit.org/
 
 Setup
@@ -7,11 +8,11 @@ Setup
 
 Start
 Start Mongodb in local
-- create mongo db folder. exammple C:\db
+- create mongo db folder. example C:\db
 - run cmd window command 
 - enter command C:>mongod --dbpath C:\db
 Start salehub app
-- clone saleshub to your localdrive. exammple C:\projects\saleshub
+- clone saleshub to your localdrive. example C:\projects\saleshub
 - change file .env NODE_ENV=dev
 - run cmd window command 
 - cd to saleshub folder
