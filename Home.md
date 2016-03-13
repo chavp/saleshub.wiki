@@ -1,1 +1,1 @@
-Welcome to the saleshub wiki!
+* Begin[https://github.com/chavp/saleshub/wiki/Begin]
